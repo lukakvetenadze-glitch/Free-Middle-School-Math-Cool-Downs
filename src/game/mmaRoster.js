@@ -78,8 +78,8 @@ export const MMA_FIGHTERS = [
   },
   // Bantamweight (135)
   {
-    id: "luka-petrov",
-    name: "Luka Petrov",
+    id: "nikolai-petrov",
+    name: "Nikolai Petrov",
     nickname: "Red Comet",
     division: "bantamweight",
     weightLbs: 135,
