@@ -18873,7 +18873,7 @@
       "size": "standard",
       "engine": "three-mma",
       "iframeSrc": "",
-      "image": "/src/assets/images/mma_octagon_tile_1798687523556.jpg",
+      "image": "./src/assets/images/mma_octagon_tile_1798687523556.jpg",
       "accent": "#991b1b",
       "controls": "WASD Move · J Jab · K Hook · L Kick · U Takedown · I Guard",
       "description": "Optional built-in 3D octagon demo with 8 weight classes, walkout music, commentary, and two arenas.",

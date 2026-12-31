@@ -175,7 +175,7 @@ export const GamesPortal = ({ onExitToMath }) => {
   const playerWrapRef = useRef(null);
   useEffect(() => {
     let alive = true;
-    fetch("/games.json").then((res) => {
+    fetch("./games.json").then((res) => {
       if (!res.ok) throw new Error("Failed to load catalog.");
       return res.json();
     }).then((data) => {
